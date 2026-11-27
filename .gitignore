@@ -1,0 +1,28 @@
+# ===== 第三方库：由 STM32CubeMX 依据 .ioc 自动生成，不入库 =====
+Drivers/
+
+# ===== 竞赛资料数据包（约 3GB，不入库）=====
+蓝桥杯模拟赛_嵌入式数据资源包/
+
+# ===== Keil MDK 构建产物 =====
+*.o
+*.d
+*.crf
+*.dep
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.sct
+*.htm
+*.lst
+*.bak
+
+# ===== Keil 用户本地文件 =====
+*.uvguix.*
+build.log
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
